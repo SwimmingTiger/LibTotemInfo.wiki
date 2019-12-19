@@ -1,21 +1,33 @@
+### How to run
+
+Run this script in WowLua.
+
+Download Wowlua from https://www.curseforge.com/wow/addons/wowlua
+
+Please switch the interface language to English, otherwise the result may be incorrect.
+
+### How to view the result
+
+You can download ViragDevTool to view the result.
+
+https://www.curseforge.com/wow/addons/varrendevtool
+
+### How to get the result as a Lua file?
+Add this line to the `.toc` file of a addon:
+```
+## SavedVariables: TotemSpells
+```
+
+Then enter the game, run this code in WowLua window, and exit the game from the menu.
+(Don't use Alt + F4 or Task Manager, or the result will not be saved.)
+
+Then, you can find `<addon-name>.lua` in 
+`World of Warcraft\_classic_\WTF\Account\<your-account-id>\SavedVariables` folder
+with the `TotemSpells` table in it.
+
+### The code
+
 ```lua
--- Run this script in WowLua.
--- Download Wowlua from <https://www.curseforge.com/wow/addons/wowlua>
--- Please switch the interface language to English, otherwise the result may be incorrect.
-
--- You can download ViragDevTool to view the result.
--- <https://www.curseforge.com/wow/addons/varrendevtool>
-
--- How to get the result as a Lua file?
--- Add this line to the `.toc` file of a addon:
--- ## SavedVariables: TotemSpells
---
--- Then enter the game, run this code in WowLua window, and exit the game from the menu.
--- (Don't use Alt + F4 or Task Manager, or the result will not be saved.)
--- Then, you can find `<addon-name>.lua` in 
--- `World of Warcraft\_classic_\WTF\Account\<your-account-id>\SavedVariables` folder
--- with the `TotemSpells` table.
-
 TotemSpells = {}
 
 local TotemItems = {
