@@ -116,3 +116,6 @@ if WowLuaFrameOutput then
 end
 run()
 ```
+
+### The current result
+https://github.com/SwimmingTiger/LibTotemInfo/blob/master/GetTotemInfo.lua#L27
