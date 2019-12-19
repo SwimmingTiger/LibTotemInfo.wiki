@@ -1,3 +1,4 @@
+```lua
 -- Run this script in WowLua.
 -- Download Wowlua from <https://www.curseforge.com/wow/addons/wowlua>
 -- Please switch the interface language to English, otherwise the result may be incorrect.
@@ -86,3 +87,4 @@ if WowLuaFrameOutput then
     WowLuaFrameOutput:SetTextCopyable(true)
 end
 run()
+```
