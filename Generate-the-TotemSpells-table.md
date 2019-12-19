@@ -1,9 +1,8 @@
-```lua
 -- Run this script in WowLua.
 -- Download Wowlua from <https://www.curseforge.com/wow/addons/wowlua>
 -- Please switch the interface language to English, otherwise the result may be incorrect.
 
-LogTotemInfo = {}
+TotemSpells = {}
 
 local TotemItems = {
     Earth = EARTH_TOTEM_SLOT,
@@ -73,7 +72,7 @@ local function run()
                     name = name,
                     duration = duration
                 }
-                LogTotemInfo[i] = totem
+                TotemSpells[i] = totem
                 if ViragDevTool_AddData then
                     ViragDevTool_AddData(totem, name .. ' (' .. i .. ')')
                 end
@@ -87,4 +86,3 @@ if WowLuaFrameOutput then
     WowLuaFrameOutput:SetTextCopyable(true)
 end
 run()
-```
