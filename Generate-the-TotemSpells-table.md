@@ -7,7 +7,7 @@
 -- <https://www.curseforge.com/wow/addons/varrendevtool>
 
 -- How to get the result as a Lua file?
--- Add this to the .toc file of a addon:
+-- Add this line to the `.toc` file of a addon:
 -- ## SavedVariables: TotemSpells
 --
 -- Then enter the game, run this code in WowLua window, and exit the game from the menu.
