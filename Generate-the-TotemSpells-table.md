@@ -80,6 +80,9 @@ local function run()
             end
         end
     end
+    if ViragDevTool_AddData then
+        ViragDevTool_AddData(TotemSpells, 'TotemSpells')
+    end
 end
 
 if WowLuaFrameOutput then
