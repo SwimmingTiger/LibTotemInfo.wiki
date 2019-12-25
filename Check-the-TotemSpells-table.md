@@ -4,6 +4,8 @@ Run this script in WowLua.
 
 Download Wowlua from https://www.curseforge.com/wow/addons/wowlua
 
+If there are no `not found`, check passed.
+
 ```lua
  local TotemSpells = {
     -- Paste your generated `TotemSpells` table here.
