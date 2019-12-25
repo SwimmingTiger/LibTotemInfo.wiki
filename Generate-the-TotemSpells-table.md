@@ -129,4 +129,4 @@ run()
 https://github.com/SwimmingTiger/LibTotemInfo/blob/master/GetTotemInfo.lua#L33
 
 ### Check the table
-See [Check the TotemSpells table](../Check-the-TotemSpells-table).
+See [Check the TotemSpells table](Check-the-TotemSpells-table).
