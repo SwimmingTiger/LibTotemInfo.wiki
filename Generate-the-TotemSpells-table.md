@@ -126,4 +126,7 @@ run()
 ```
 
 ### The current result
-https://github.com/SwimmingTiger/LibTotemInfo/blob/master/GetTotemInfo.lua#L27
+https://github.com/SwimmingTiger/LibTotemInfo/blob/master/GetTotemInfo.lua#L33
+
+### Check the table
+See [Check the TotemSpells table](../Check-the-TotemSpells-table).
