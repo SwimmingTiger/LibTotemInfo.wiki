@@ -28,6 +28,7 @@ with the `TotemSpells` table in it.
 ### The code
 
 ```lua
+
 TotemSpells = {}
 
 local TotemItems = {
@@ -35,6 +36,10 @@ local TotemItems = {
     Fire = FIRE_TOTEM_SLOT,
     Water = WATER_TOTEM_SLOT,
     Air = AIR_TOTEM_SLOT
+}
+
+local RankTable = {
+    "I", "II", "III", "IV", "V", "VI", "VII", "VIII"
 }
 
 local function getElement(i, name)
@@ -87,8 +92,10 @@ local function run()
         if args and args[1] and string.match(args[1], 'Totem$') then
             local name = args[1]
             local subtext = GetSpellSubtext(i)
+            local rank = nil
             if subtext and #subtext > 0 then
-                name = name .. ' ' .. subtext
+                rank = subtext:match('[0-9]+')
+                name = name .. ' ' .. RankTable[rank]
             end
             local duration = getDuration(i, name)
             local element = getElement(i, name)
@@ -96,6 +103,7 @@ local function run()
                 local totem = {
                     element = element,
                     name = name,
+                    rank = rank,
                     duration = duration
                 }
                 TotemSpells[i] = totem
