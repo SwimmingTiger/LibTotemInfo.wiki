@@ -17,7 +17,7 @@ Download Wowlua from https://www.curseforge.com/wow/addons/wowlua
 		  "Cast-3-4447-1-34-836-0001FA6500", -- [2]
 		  836, -- [3]
 	   },
-	   ["spellInfo"] = {
+	   --[[["spellInfo"] = {
 		  "LOGINEFFECT", -- [1]
 		  nil, -- [2]
 		  136235, -- [3]
@@ -25,7 +25,7 @@ Download Wowlua from https://www.curseforge.com/wow/addons/wowlua
 		  0, -- [5]
 		  0, -- [6]
 		  836, -- [7]
-	   },
+	   },]]
 	   ["event"] = "UNIT_SPELLCAST_SUCCEEDED",
 	   ["spellID"] = 836,
 	}, -- [1]
@@ -601,7 +601,7 @@ Download Wowlua from https://www.curseforge.com/wow/addons/wowlua
 		  "Cast-3-4447-1-34-23247-00037A66E2", -- [2]
 		  23247, -- [3]
 	   },
-	   ["spellInfo"] = {
+	   --[[["spellInfo"] = {
 		  "Great White Kodo", -- [1]
 		  nil, -- [2]
 		  132243, -- [3]
@@ -609,7 +609,7 @@ Download Wowlua from https://www.curseforge.com/wow/addons/wowlua
 		  0, -- [5]
 		  0, -- [6]
 		  23247, -- [7]
-	   },
+	   },]]
 	   ["event"] = "UNIT_SPELLCAST_SUCCEEDED",
 	   ["spellID"] = 23247,
 	}, -- [52]
